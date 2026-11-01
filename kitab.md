@@ -1331,7 +1331,7 @@
 3:19:5:2 mulai melemah kekuatannya,
 3:19:5:3 maka tepuk-tepuklah ia perlahan pada telapak tanganmu
 3:19:5:4 atau tukarlah letak kedua baterainya,
-3:19:5:5 niscaya dengan izin Tuhan ia masih sanggup bertahan melayani
+3:19:5:5 niscaya ia masih sanggup bertahan melayani
 3:19:5:6 selama sepekan lagi.
 
 3:19:6:1 Dan janganlah kamu mengelupas bungkus plastik bening
@@ -1905,7 +1905,7 @@
 
 3:25:10:1 Ketahuilah bahwa mengenakan pakaian yang bersih, harum,
 3:25:10:2 lagi menutup sopan itu bukanlah untuk menyombongkan kekayaan,
-3:25:10:3 melainkan sebagai tanda syukur memuliakan jasad pemberian Tuhan,
+3:25:10:3 melainkan sebagai tanda syukur memuliakan jasad,
 3:25:10:4 serta menghormati pandangan siapa saja yang berjumpa denganmu.
 
 3:25:11:1 Dan tatkala kamu melicinkan celana kain dengan besi pemanas,
@@ -2039,7 +2039,7 @@
 
 3:27:6:1 Sesungguhnya cucuran keringat pagi
 3:27:6:2 yang disinari hangat matahari pada pukul tujuh itu,
-3:27:6:3 adalah karunia obat kesehatan yang cuma-cuma dari Tuhanmu,
+3:27:6:3 adalah karunia obat kesehatan yang cuma-cuma,
 3:27:6:4 maka tiada perlu kamu membayar iuran tempat kebugaran yang mahal
 3:27:6:5 apabila halaman rumahmu masih disinari cahaya pagi.
 
@@ -2376,7 +2376,7 @@
 3:31:2:2 maka tiuplah ubun-ubun kepalanya sebanyak tiga kali
 3:31:2:3 dengan tiupan yang lembut,
 3:31:2:4 sesungguhnya hal itu terdengar ganjil bagi akal manusia,
-3:31:2:5 namun dengan izin Tuhan cara itu senantiasa mendatangkan kelegaan.
+3:31:2:5 namun cara itu senantiasa mendatangkan kelegaan.
 
 3:31:3:1 Adapun perkataan orang-orang tua yang melarangmu duduk di hadapan pintu
 3:31:3:2 karena dikhawatirkan menjauhkan jodohmu,
@@ -2775,7 +2775,7 @@
 
 4:35:9:1 Dan apabila kamu melihat orang-orang
 4:35:9:2 yang lebih sempit penghidupannya daripadamu di jalanan,
-4:35:9:3 maka tundukkanlah kepalamu dan ucapkanlah syukur kepada Tuhanmu,
+4:35:9:3 maka tundukkanlah kepalamu dan ucapkanlah syukur,
 4:35:9:4 sebab sesungguhnya itulah penawar yang paling mujarab
 4:35:9:5 bagi penyakit hati yang suka mengeluh.
 
@@ -2797,7 +2797,7 @@
 4:35:13:1 Maka selama hari ini tungku dapurmu masih mengepulkan asap
 4:35:13:2 dan anak-anakmu dapat menuntut ilmu dengan tenang,
 4:35:13:3 tariklah napasmu dengan dada yang lapang,
-4:35:13:4 lalu ucapkanlah segala puji syukur kehadirat Tuhan Pemberi Kehidupan.
+4:35:13:4 lalu ucapkanlah segala puji syukur.
 
 ---
 
@@ -2909,7 +2909,7 @@
 
 4:37:6:1 Maka sebelum kakimu melangkah keluar melewati ambang pintu rumah
 4:37:6:2 untuk berangkat mencari nafkah,
-4:37:6:3 berhentilah kamu sejenak seraya memanjatkan doa perlindungan kepada Tuhanmu,
+4:37:6:3 berhentilah kamu sejenak seraya memanjatkan doa perlindungan,
 4:37:6:4 sebab sesungguhnya langkah perjalanan yang dimulai dengan doa itu
 4:37:6:5 akan senantiasa dijaga
 4:37:6:6 hingga kembali pulang.
@@ -2987,7 +2987,7 @@
 
 4:38:4:1 Dan apabila beban kehidupan terasa terlampau berat menghimpit pundakmu,
 4:38:4:2 maka tiada mengapa kamu menumpahkan air matamu
-4:38:4:3 di dalam doa kepada Tuhanmu,
+4:38:4:3 di dalam harap,
 4:38:4:4 sebab sesungguhnya seorang bapak itu pun adalah manusia biasa
 4:38:4:5 yang memiliki rasa pedih di hati,
 4:38:4:6 dan bukanlah patung batu yang keras.
@@ -2997,10 +2997,10 @@
 4:38:5:3 Maka apabila ujian hidup yang menimpamu terasa semakin besar,
 4:38:5:4 ketahuilah bahwa yang demikian itu adalah pertanda derajatmu sedang ditinggikan.
 
-4:38:6:1 Janganlah sekali-kali kamu berputus asa dari rahmat Tuhanmu
+4:38:6:1 Janganlah sekali-kali kamu berputus asa
 4:38:6:2 tatkala satu pintu rezeki tertutup di hadapanmu,
-4:38:6:3 sebab sesungguhnya Tuhan tiada pernah menutup satu pintu bagi hamba-Nya,
-4:38:6:4 melainkan Dia telah membukakan pintu yang lain
+4:38:6:3 sebab sesungguhnya hidup tiada pernah menutup satu pintu,
+4:38:6:4 melainkan telah membukakan pintu yang lain
 4:38:6:5 yang jauh lebih baik bagimu.
 
 4:38:7:1 Maka apabila kamu ditimpa kehilangan harta atau suatu barang,
@@ -3023,7 +3023,7 @@
 4:38:10:1 Sesungguhnya arti ikhlas itu bukanlah berarti hatimu tiada merasakan kesedihan
 4:38:10:2 tatkala ditimpa kehilangan,
 4:38:10:3 melainkan kamu tetap menaruh keyakinan yang penuh di dadamu,
-4:38:10:4 bahwa ketetapan Tuhanmu itu senantiasa lebih indah
+4:38:10:4 bahwa ketetapan itu senantiasa lebih indah
 4:38:10:5 daripada apa yang kamu rencanakan sendiri.
 
 4:38:11:1 Dan ingatlah bahwa kegelapan malam yang paling pekat itu
@@ -3032,7 +3032,7 @@
 4:38:11:4 maka bersabarlah kamu bertahan sejenak lagi,
 4:38:11:5 sebab sesungguhnya cahaya terangmu telah amat dekat.
 
-4:38:12:1 Sesungguhnya Tuhan tiada pernah keliru mengukur kekuatan pundak hamba-hamba-Nya,
+4:38:12:1 Sesungguhnya hidup tiada pernah keliru mengukur kekuatan pundak manusia,
 4:38:12:2 maka apabila beban yang berat ini diletakkan
 4:38:12:3 ke atas pundakmu hari ini,
 4:38:12:4 ketahuilah bahwa sesungguhnya kamulah orang yang paling sanggup untuk memikulnya.
@@ -3166,7 +3166,7 @@
 
 4:40:8:1 Maka apabila manusia melambungkan pujian atas keberhasilan kerjamu,
 4:40:8:2 ucapkanlah terima kasih dengan santun
-4:40:8:3 lalu kembalikanlah segala puji itu kepada Tuhanmu,
+4:40:8:3 lalu bersyukurlah,
 4:40:8:4 sebab sesungguhnya pujian yang ditelan mentah-mentah ke dalam dada itu
 4:40:8:5 mudah berubah menjadi racun kesombongan.
 
@@ -3194,7 +3194,7 @@
 4:41:1:1 Sesungguhnya kewajiban kita sebagai manusia itu
 4:41:1:2 hanyalah bekerja dan berusaha dengan sekuat-kuat kemampuan kita,
 4:41:1:3 adapun mengenai bagaimanakah kesudahan hasilnya kelak,
-4:41:1:4 maka serahkanlah ketetapannya itu kepada Tuhan Pengatur Semesta Alam.
+4:41:1:4 maka serahkanlah ketetapannya itu.
 
 4:41:2:1 Dan janganlah hatimu lekas dipenuhi sangkaan buruk ataupun kedengkian
 4:41:2:2 tatkala kamu melihat tetangga sebelahmu membeli barang yang baru,
@@ -3218,7 +3218,7 @@
 4:41:5:1 Dan perhatikanlah burung-burung yang terbang meninggalkan sarangnya
 4:41:5:2 pada setiap waktu subuh:
 4:41:5:3 mereka berangkat dengan perut yang lapar
-4:41:5:4 namun penuh keyakinan kepada Tuhannya,
+4:41:5:4 namun penuh keyakinan,
 4:41:5:5 lalu mereka kembali pulang di waktu petang
 4:41:5:6 dengan membawa kecukupan rezeki bagi anak-anaknya.
 
@@ -3230,7 +3230,7 @@
 4:41:7:1 Dan apabila suatu rencana yang telah kamu usahakan dengan bersungguh-sungguh
 4:41:7:2 tetap menemui kegagalan,
 4:41:7:3 maka janganlah kamu mencela ketetapan takdirmu,
-4:41:7:4 sebab boleh jadi kegagalan itu adalah cara Tuhanmu menyelamatkanmu
+4:41:7:4 sebab boleh jadi kegagalan itu adalah cara hidup menyelamatkanmu
 4:41:7:5 dari jalan yang mencelakakanmu.
 
 4:41:8:1 Ketahuilah bahwa berdoa tanpa disertai usaha adalah kedustaan,
@@ -3409,7 +3409,7 @@
 4:43:8:5 tatkala tidur berjajar di bawah satu selimut yang sama,
 4:43:8:6 supaya hangatnya persaudaraan tidak membeku digerus oleh kesibukan usia dewasa.
 
-4:43:9:1 Dan apabila kedua orang tua telah berpulang menghadap Tuhan,
+4:43:9:1 Dan apabila kedua orang tua telah berpulang,
 4:43:9:2 maka saudara yang paling tua usianya itulah
 4:43:9:3 pengganti bapak dan ibu untuk mengayomi adik-adiknya,
 4:43:9:4 dan bukanlah untuk berkuasa menindas mereka.
@@ -3474,7 +3474,7 @@
 4:44:4:2 hanyalah para penempuh jalan
 4:44:4:3 yang sedang menunggu giliran dipanggil pulang,
 4:44:4:4 maka penuhilah perbekalan amal kebaikanmu sejak sekarang,
-4:44:4:5 sebab sesungguhnya surat perjalanan pulang menghadap Tuhanmu itu
+4:44:4:5 sebab sesungguhnya surat perjalanan pulang itu
 4:44:4:6 tiada dapat ditukar ataupun diulang kembali.
 
 4:44:5:1 Dan apabila bapakmu pada masa tuanya mengulang-ulang cerita masa mudanya yang sama
@@ -3496,7 +3496,7 @@
 4:44:7:4 sembari ia memangku cucu-cucunya bermain dengan riang di halaman rumah.
 
 4:44:8:1 Maka janganlah kamu menunggu sampai kedua orang tuamu jatuh terbaring sakit
-4:44:8:2 atau telah berpulang ke rahmat Tuhan,
+4:44:8:2 atau telah berpulang,
 4:44:8:3 barulah kamu sibuk mencari-cari waktu luang untuk datang menjenguknya,
 4:44:8:4 sebab sesungguhnya air mata penyesalan
 4:44:8:5 di atas tanah kuburan itu

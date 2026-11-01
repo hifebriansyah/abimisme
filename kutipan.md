@@ -397,7 +397,7 @@ Bab 27: Olahraga, Bulu Tangkis, dan Keringat Pagi
 3:27:3 Sepatu olahraga itu gak usah beli yang jutaan rupiah kalau ujung-ujungnya cuma dipakai setahun sekali pas gerak jalan tujuh belasan.
 3:27:4 Sebelum mulai olahraga, putar pinggang dan lemaskan otot dulu; umur segini salah gerak dikit saja besoknya urat pinggang bisa kecetit.
 3:27:5 Habis lari pagi jangan langsung duduk selonjoran sambil nenggak air es; jalan pelan-pelan dulu atur napas biar jantung gak kaget.
-3:27:6 Keringat pagi kena sinar matahari jam tujuh itu vitamin gratis dari Tuhan; gak perlu bayar iuran tempat kebugaran mahal-mahal.
+3:27:6 Keringat pagi kena sinar matahari jam tujuh itu vitamin gratis; gak perlu bayar iuran tempat kebugaran mahal-mahal.
 3:27:7 Kalau pas main bulu tangkis kok-nya jatuh dekat garis, gak usah debat panjang masuk atau keluar; kasih aja poinnya ke lawan biar mainnya lanjut.
 3:27:8 Handuk kecil di leher waktu olahraga pagi itu wajib dibawa; keringat di leher kalau dibiarin kering kena angin malah bikin masuk angin.
 3:27:9 Jangan habis bakar seratus kalori jalan pagi, pulangnya langsung mampir borong bubur ayam pakai sate usus tiga tusuk sama gorengan empat; impas pun enggak.
@@ -572,13 +572,13 @@ Bab 38: Ujian Hidup, Sabar, dan Ikhlas Melepaskan
 4:38:3 Hidup ini persis kayak orang naik sepeda: kalau jalannya lagi berat berarti kita lagi nanjak, nanti juga ada waktunya turunan yang semilir adem.
 4:38:4 Kalau beban hidup lagi berat banget, nangis dalam doa itu gak apa-apa; bapak juga manusia biasa yang punya hati, bukan patung beton.
 4:38:5 Pohon yang makin tinggi itu makin kencang angin yang menerpanya; kalau ujian hidupmu makin besar, tandanya kelasmu sedang dinaikkan.
-4:38:6 Jangan pernah putus asa waktu satu pintu rezeki tertutup di depan mata; Tuhan gak pernah nutup satu pintu kecuali sudah menyiapkan pintu lain yang lebih baik.
+4:38:6 Jangan pernah putus asa waktu satu pintu rezeki tertutup di depan mata; hidup gak pernah nutup satu pintu kecuali sudah menyiapkan pintu lain yang lebih baik.
 4:38:7 Kehilangan barang atau uang itu anggap saja sedekah buang sial; selama raga kita dan keluarga masih utuh sehat, harta bisa dicari kembali.
 4:38:8 Air laut yang tenang gak pernah melahirkan pelaut yang tangguh; justru ombak dan badai masalah itulah yang menempa mentalmu jadi baja.
 4:38:9 Kalau lagi ditimpa masalah bertubi-tubi, urai satu per satu kayak mengurai benang kusut; jangan ditarik paksa sekaligus, nanti malah makin mati simpulnya.
-4:38:10 Ikhlas itu bukan berarti tidak merasa sedih saat kehilangan, tapi tetap percaya penuh bahwa rencana Tuhan selalu lebih indah daripada rencana kita.
+4:38:10 Ikhlas itu bukan berarti tidak merasa sedih saat kehilangan, tapi tetap percaya penuh bahwa ketetapan itu selalu lebih indah daripada rencana kita.
 4:38:11 Malam paling gelap itu justru terjadi sesaat sebelum fajar subuh menyingsing; bertahanlah sebentar lagi, terangmu sudah dekat.
-4:38:12 Tuhan gak pernah salah ukur pundak hamba-Nya; kalau beban ini ditaruh di pundakmu, berarti memang kamu yang paling kuat memikulnya.
+4:38:12 Hidup gak pernah salah ukur pundak manusia; kalau beban ini ditaruh di pundakmu, berarti memang kamu yang paling kuat memikulnya.
 
 Bab 39: Sedekah, Berbagi, dan Tangan di Atas
 4:39:1 Kalau ada pengamen atau peminta-minta lewat dan kamu mau ngasih, kasihlah dengan sopan; kalau belum bisa ngasih, tolak baik-baik jangan buang muka.
@@ -604,13 +604,13 @@ Bab 40: Rendah Hati, Kesombongan, dan Ilmu Padi
 4:40:5 Pakailah ilmu padi di sawah: makin berisi bulirnya, makin merunduk tangkainya; yang berdiri tegak mendongak ke langit itu tandanya padi hampa.
 4:40:6 Tong kosong itu nyaring bunyinya; orang yang paling berisik menyombongkan kehebatannya biasanya justru yang paling tipis ilmunya.
 4:40:7 Jangan pernah meremehkan orang hanya dari pakaiannya yang sederhana; bisa jadi orang yang pakai kaos oblong dan sandal jepit di pasar itu pemilik rukonya.
-4:40:8 Kalau dipuji orang, ucapkan terima kasih lalu kembalikan pujiannya pada Tuhan; pujian itu kalau ditelan mentah-mentah bisa jadi racun kesombongan.
+4:40:8 Kalau dipuji orang, ucapkan terima kasih lalu bersyukurlah; pujian itu kalau ditelan mentah-mentah bisa jadi racun kesombongan.
 4:40:9 Tetaplah mau belajar dan mendengar nasihat sekalipun datangnya dari anak kecil atau orang yang lebih muda; kebenaran itu dilihat dari isinya, bukan siapa yang bicara.
 4:40:10 Di atas langit masih ada langit; setinggi apa pun pencapaianmu hari ini, tetaplah membumi karena kita semua berasal dari tanah.
 4:40:11 Orang yang rendah hati itu gak pernah bisa dijatuhkan siapa pun, karena dia sudah memilih duduk di tempat yang teduh sejak awal.
 
 Bab 41: Ikhtiar, Prasangka Baik, dan Tawakal
-4:41:1 Bagian kita sebagai manusia itu bekerja dan berusaha semaksimal mungkin; soal hasil akhirnya gimana, biarkan Tuhan dan semesta yang menentukan.
+4:41:1 Bagian kita sebagai manusia itu bekerja dan berusaha semaksimal mungkin; soal hasil akhirnya gimana, biarkan semesta yang menentukan.
 4:41:2 Jangan gampang curiga atau iri kalau lihat tetangga sebelah beli barang baru; prasangka baik saja, siapa tahu itu buah tabungan bertahun-tahun.
 4:41:3 Berserah diri atau tawakal itu artinya motor dikunci ganda dulu baru berdoa, bukan kunci masih nyantol di kontak terus bilang "pasrah aja".
 4:41:4 Kalau hari ini dagangan atau usahamu lagi sepi, tutup warung dengan senyum dan coba lagi besok; matahari saja tenggelam sore ini buat terbit lagi besok pagi.

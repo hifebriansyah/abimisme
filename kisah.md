@@ -280,7 +280,7 @@ Dinda yang duduk di seberang meja mengerjap heran menahan senyum. "Pak, dari dul
 
 Pak Abi kembali duduk di kursinya sambil tersenyum tenang:
 
-*Dan apabila seorang anak kecil tersedak oleh makanannya, maka tiuplah ubun-ubun kepalanya sebanyak tiga kali dengan tiupan yang lembut; sesungguhnya hal itu terdengar ganjil bagi akal manusia, namun dengan izin Tuhan cara itu senantiasa mendatangkan kelegaan* `(3:31:2:1–5)`.
+*Dan apabila seorang anak kecil tersedak oleh makanannya, maka tiuplah ubun-ubun kepalanya sebanyak tiga kali dengan tiupan yang lembut; sesungguhnya hal itu terdengar ganjil bagi akal manusia, namun cara itu senantiasa mendatangkan kelegaan* `(3:31:2:1–5)`.
 
 Suasana meja makan kembali hangat. Namun menjelang akhir makan malam, Dinda mengaduk-aduk sisa sayur di piringnya sambil bergumam pelan bahwa kuah lodeh malam itu terasa agak kurang garam dibanding biasanya. Sebelum Ibu sempat menyahut dari ujung meja, Pak Abi sudah lebih dulu melirik piring Dinda dengan tatapan teduh namun membela istrinya:
 
@@ -416,7 +416,7 @@ Beliau lalu mengambil dua toples abon dan sambal kering dari tangan Ibu, menyusu
 
 Ketika koper telah ditutup rapat dan Raka melangkah menuju ambang pintu depan untuk berpamitan kepada Ibu, Dinda, dan Bima, Pak Abi menahan bahu putra sulungnya tepat di depan kusen pintu. Mereka berdiri hening sejenak, menundukkan kepala memanjatkan doa keselamatan sebelum kaki Raka melangkah turun ke halaman:
 
-*Maka sebelum kakimu melangkah keluar melewati ambang pintu rumah untuk berangkat mencari nafkah, berhentilah kamu sejenak seraya memanjatkan doa perlindungan kepada Tuhanmu; sebab sesungguhnya langkah perjalanan yang dimulai dengan doa itu akan senantiasa dijaga hingga kembali pulang* `(4:37:6:1–6)`.
+*Maka sebelum kakimu melangkah keluar melewati ambang pintu rumah untuk berangkat mencari nafkah, berhentilah kamu sejenak seraya memanjatkan doa perlindungan; sebab sesungguhnya langkah perjalanan yang dimulai dengan doa itu akan senantiasa dijaga hingga kembali pulang* `(4:37:6:1–6)`.
 
 Setibanya di terminal bus yang riuh oleh deru mesin dan seruan kernet, Pak Abi membantu mengangkat koper Raka ke bagasi samping bus. Sesaat sebelum Raka menaiki tangga bus, Pak Abi merogoh saku kemejanya dan menyelipkan sebuah amplop cokelat kecil yang telah dilipat rapi ke dalam saku dalam jaket Raka, lalu menggenggam erat tangan putranya:
 
@@ -1044,7 +1044,7 @@ Pak Abi duduk di kursi sebelah putrinya. Saat langit timur mulai terang, tampak 
 
 *(Dinda,) maka apabila hari ini perniagaan atau usahamu sedang sunyi dari pembeli, tutuplah kedaimu dengan senyuman syukur dan berusahalah kembali esok harinya; tidakkah kamu melihat matahari yang tenggelam pada petang hari ini semata-mata untuk terbit kembali esok pagi?* `(4:41:4:1–5)`.
 
-*Dan perhatikanlah burung-burung yang terbang meninggalkan sarangnya pada setiap waktu subuh: mereka berangkat dengan perut yang lapar namun penuh keyakinan kepada Tuhannya, lalu mereka kembali pulang di waktu petang dengan membawa kecukupan rezeki bagi anak-anaknya* `(4:41:5:1–6)`.
+*Dan perhatikanlah burung-burung yang terbang meninggalkan sarangnya pada setiap waktu subuh: mereka berangkat dengan perut yang lapar namun penuh keyakinan, lalu mereka kembali pulang di waktu petang dengan membawa kecukupan rezeki bagi anak-anaknya* `(4:41:5:1–6)`.
 
 Sebelum Dinda berangkat membuka kembali kedai kuenya pagi itu, Pak Abi ikut mengangkat kotak-kotak kue hangat ke atas meja depan dan membisikkan satu pesan perniagaan yang selalu beliau pegang:
 
