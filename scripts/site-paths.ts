@@ -12,6 +12,7 @@ export function publicPaths(): string[] {
   const stories = parseKisah(read("kisah.md"), jilidOfBab);
   return [
     "/",
+    "/cari",
     "/kitab",
     ...jilids.map((j) => `/kitab/${j.no}`),
     "/kisah",

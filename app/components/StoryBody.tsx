@@ -64,7 +64,7 @@ export function RefPanel({ r }: RefPanelProps) {
   );
 }
 
-function Paragraph({ text }: { text: string }) {
+function Paragraph({ text, id }: { text: string; id?: string }) {
   const [open, setOpen] = useState<number | null>(null);
   const refs: Ref[] = [];
   const nodes: ReactNode[] = [];
@@ -92,7 +92,7 @@ function Paragraph({ text }: { text: string }) {
   if (last < text.length) nodes.push(text.slice(last));
   return (
     <>
-      <p>{nodes}</p>
+      <p id={id}>{nodes}</p>
       {open !== null && <RefPanel r={refs[open]} />}
     </>
   );
@@ -107,7 +107,7 @@ export function StoryBody({ body }: { body: string }) {
         .map((p) => p.trim())
         .filter((p) => p && !/^-{3,}$/.test(p))
         .map((p, i) => (
-          <Paragraph key={i} text={p.replace(/\n/g, " ")} />
+          <Paragraph key={i} id={`p-${i + 1}`} text={p.replace(/\n/g, " ")} />
         ))}
     </div>
   );

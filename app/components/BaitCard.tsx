@@ -1,6 +1,26 @@
+import { Fragment } from "react";
 import { Link } from "react-router";
 import { asliOf, baitCode, baitPagePath, baitPath, usedIn, type Bait } from "~/lib/content";
+import { highlightParts } from "~/lib/search";
 import { Icon } from "./Icon";
+
+export function Highlighted({ text, terms }: { text: string; terms?: string[] }) {
+  if (!terms || terms.length === 0) return <>{text}</>;
+  const parts = highlightParts(text, terms);
+  return (
+    <>
+      {parts.map((p, i) =>
+        p.match ? (
+          <mark key={i} className="search-hl">
+            {p.text}
+          </mark>
+        ) : (
+          <Fragment key={i}>{p.text}</Fragment>
+        ),
+      )}
+    </>
+  );
+}
 
 export type BaitCardProps = {
   bait: Bait;
@@ -8,11 +28,13 @@ export type BaitCardProps = {
   selection?: { from: number; to: number } | null;
   /** open "Kata Bapak aslinya" from the start */
   asliOpen?: boolean;
+  /** optional search terms to highlight in verses and kutipan asli */
+  highlightTerms?: string[];
   onVerse?: (sub: number) => void;
   onShare?: () => void;
 };
 
-export function BaitCard({ bait, selection, asliOpen, onVerse, onShare }: BaitCardProps) {
+export function BaitCard({ bait, selection, asliOpen, highlightTerms, onVerse, onShare }: BaitCardProps) {
   const asli = asliOf(bait);
   const used = usedIn.get(`${bait.bab}:${bait.no}`) ?? [];
   const code = baitCode(bait);
@@ -39,7 +61,7 @@ export function BaitCard({ bait, selection, asliOpen, onVerse, onShare }: BaitCa
           onClick={() => onVerse?.(v.sub)}
         >
           <sup>{v.sub}</sup>
-          {v.text}
+          <Highlighted text={v.text} terms={highlightTerms} />
         </span>
       ))}
       {asli && (
@@ -47,7 +69,9 @@ export function BaitCard({ bait, selection, asliOpen, onVerse, onShare }: BaitCa
           <summary>
             <Icon name="quote" /> Kata Bapak aslinya
           </summary>
-          <p>“{asli}”</p>
+          <p>
+            “<Highlighted text={asli} terms={highlightTerms} />”
+          </p>
         </details>
       )}
       {used.length > 0 && (

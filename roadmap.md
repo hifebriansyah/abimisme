@@ -84,7 +84,7 @@ Analytics must be **cookieless** (Cloudflare Web Analytics for page views) plus 
 
 1. **Kitab first.** Every screen should still feel like reading a warm old book. Paper `#f7f1e6`, ink `#2a2118`, terracotta `#b5532c`, lantern `#ffe3a3`.
 2. **Static first.** Reading, search, quiz, bookmarks stay 100% client-side and work offline. A backend is only for things that *must* be server-side (posting to social media, login, payments, AI).
-3. **No ads, no dark patterns.** No banners, no popups, no interstitials, no "log in to read". Paid things are *extra*, never a wall in front of the kitab.
+3. **No ads, no dark patterns.** No banners, no popups, no interstitials. Kitab, kutipan, kisah and search never need login. The one exception is the later part of the comic (FM5), which only asks for a free Google sign-in. Paid things are *extra*, never a wall in front of the kitab.
 4. **Free stays generous.** Everything that exists today stays free forever. Freemium caps only apply to things that cost us money per use (AI, print, storage).
 5. **Content rules are law.** Follow `claude.md`: reference format, parentheses for added context, 2–4 references per kisah, and **never change the first 3 bab**.
 6. **Bahasa Indonesia UI**, warm and short, in Pak Abi's voice ("Belum ketemu, Nak. Coba kata lain.").
@@ -97,7 +97,7 @@ Analytics must be **cookieless** (Cloudflare Web Analytics for page views) plus 
 | Tier | Meaning | Login? | Who pays |
 |---|---|---|---|
 | **Free** | Available to everyone, unlimited, forever | No | Nobody — this is the growth engine |
-| **Freemium** | Free with a generous daily/size limit; more with credits or Premium | Only when the user hits a limit or wants sync | Heavy users |
+| **Freemium** | Free with a generous daily/size limit; more with credits or Premium | Only when the user hits a limit, wants sync, or opens later comic episodes | Heavy users |
 | **Monetization** | A thing people buy (or tip) | At checkout only | Buyers / supporters |
 | **Owner tools** | Internal, only Febri sees them | Google SSO, allowlist | — (feeds the Free funnel) |
 
@@ -188,7 +188,7 @@ Filter `/kisah` by Pak Abi, Ibu, Raka, Dinda, Bima using the profiles in `manga/
 
 ### 5.2 FREEMIUM
 
-Freemium needs light **user accounts** (Google sign-in, same mechanism as the admin but open to anyone). Accounts are **only** asked for when the user hits a limit or wants sync — never to read.
+Freemium needs light **user accounts** (Google sign-in, same mechanism as the admin but open to anyone). Accounts are asked for only when the user hits a limit, wants sync, or reaches the later part of the comic (FM5) — never to read the kitab, kutipan, kisah or search.
 
 #### FM1. Sabda Bapak — AI translator · **P1 (Phase 3)**
 
@@ -213,8 +213,34 @@ Bookmarks, streaks and Kitab Bapakku synced across devices when logged in. Free 
 #### FM4. Suara Pak Abi — audio · **P2**
 Narrated bait/kisah with a soft "beranda sore" ambience. **Free:** today's nasihat. **Premium:** everything, plus offline download. Start with pre-recorded voice for the top 50 bait (a real warm bapak voice beats TTS); evaluate TTS only for the long tail.
 
+#### FM5. Komik Pak Abi — weekly 2×2 comic, free with login · **P1 (pilot in Phase 2)**
+
+**Why (owner):** the kisah are already scripts for a comic, and the characters (Pak Abi, Ibu, Raka, Dinda, Bima) already have profiles and art in `manga/`. A comic is the most shareable format we have: each panel is a ready-made social post and each new episode is a reason to come back every week. Using the comic to ask for a **free Google login** turns anonymous visitors into known returning readers, whom we can later tell about new episodes and the Kitab Bapakku and book pre-orders. It is also the cheapest way to build the account base that FM1, FM2 and FM3 need. Nobody pays for the comic; they just sign in.
+
+**What (spec):**
+- **Format:** the existing plan in `manga/plan/kisah-1.md`: 2×2 grid, 4 panels per page, 4:5 (1080×1350). One episode = one kisah, so the 44 kisah give **44 episodes**. Each page ends with the bait reference `(1:1:5)` linking to the bait page.
+- **Routes:** `/komik` (episode list) and `/komik/:slug` (reader, same slug as the kisah). Both public, both added to `scripts/site-paths.ts` (sitemap). Each episode links to its kisah ("Baca versi tulisnya") and the kisah links back to the comic.
+- **Access rule:**
+
+  | | Not logged in | Logged in (free Google account) |
+  |---|---|---|
+  | Episodes 1–4 (`FREE_EPISODES = 4`, a config value) | Full read | Full read |
+  | Episode 5 onwards (including each new weekly episode) | **Page 1 only**, then a soft fade and "Masuk dengan Google untuk lanjut baca. Gratis." | **Full read, from release day** |
+  | Share any panel or page card | Yes, page 1 of any episode | Yes, all pages |
+  | Reading progress, "lanjut baca", bookmarks (F4) synced | Device only | Synced (FM3) |
+
+  Page 1 of **every** episode is public, indexed and used as the social teaser, so search engines and social platforms always see something. The login prompt is a quiet inline block, never a modal and never before page 1.
+- **Enforcement:** the worker serves pages 2+ of episodes beyond `FREE_EPISODES` only to a valid session. Hiding them in the frontend is not enough. Free episodes (1–4) and every page 1 are plain static files.
+- **Login:** the same Google sign-in as the admin (O2), open to anyone, with no email allowlist. The worker verifies the ID token, creates the user (`users(id, email, name, created_at)`) and sets the session cookie. We store only email and name from Google, nothing else. No passwords, no other login methods. Add a short privacy note on the sign-in screen ("Kami hanya simpan email dan nama untuk membuka komik dan menyimpan bacaanmu. Tanpa iklan.") and a "Hapus akun saya" button that deletes the row and the user's synced data.
+- **Reading the rest of the site never needs login.** Kitab, kutipan, kisah, search, quiz and share cards stay open to everyone. The comic is the only content with a login prompt.
+- **Auto-post (O1) integration:** a new post kind *Komik*: page 1 as the Instagram/Facebook carousel cover, panels as a swipeable carousel (up to 4 images on X). The link goes to `/komik/:slug`, where the rest needs a login. Posted on release day.
+- **Production pipeline (per episode):** script from `kisah.md` → panel breakdown in `manga/plan/kisah-N.md` (copy the `kisah-1.md` template) → art → lettering in Bahasa Indonesia → export 4:5 pages to `public/assets/komik/{slug}/{page}.jpg` (episodes 1–4 and every page 1) or to the worker's storage (the gated pages). Character look must follow `manga/characters/*.md`.
+- **Art generation is the owner's call.** The roadmap does not authorise generating any art. Before the first episode is drawn with an image model, the engineer asks the owner for a go-ahead and states the cost (Cloudflare FLUX is free; Gemini costs about Rp 620–720 per redraw). The pilot episode is Kisah 1 (*Ban Kempis di Tikungan Senja*), where the panel plan already exists.
+
+**Done when:** the pilot episode is live at `/komik/ban-kempis-di-tikungan-senja`; a visitor who is not logged in can read episodes 1–4 fully and only page 1 of episode 5+; after Google sign-in the full episode opens without reload; the gated pages return 401 without a session; the episode list shows an open / "login to read" badge; page cards share to WhatsApp and social; every episode is in `sitemap.xml`; "Hapus akun saya" removes the account.
+
 #### Premium bundle ("Anak Berbakti")
-FM2 unlimited + FM4 all audio + extra card themes + 50 AI credits/month. Suggested **Rp 19.000/bulan or Rp 149.000/tahun** — validate with a fake-door test (button that measures clicks before we build payments).
+FM2 unlimited + FM4 all audio + extra card themes + 50 AI credits/month. The comic is **not** part of Premium: it is free for anyone who logs in. Suggested **Rp 19.000/bulan or Rp 149.000/tahun** — validate with a fake-door test (button that measures clicks before we build payments).
 
 ---
 
@@ -229,7 +255,7 @@ FM2 unlimited + FM4 all audio + extra card themes + 50 AI credits/month. Suggest
 | M5 | **Digital packs** — WA sticker pack, wallpapers, printable **Kalender 2027** | One-time download | Rp 15.000–35.000 | ~90% | Calendar: **Dec 2026** |
 | M6 | **Premium "Anak Berbakti"** | Subscription | Rp 19.000/bln | ~80% | Phase 3 |
 | M7 | **Merch** — enamel mug `2:11:9`, kaos, stiker perkakas | POD partner | Rp 59.000–129.000 | ~35% | Phase 4 |
-| M8 | **IP licensing / comic** — `manga/` into a weekly strip, then book/licensing | Later | — | — | Phase 4+ |
+| M8 | **Komik print & IP licensing** — printed *Komik Pak Abi Vol. 1* (first 12 episodes, after FM5 is live), then licensing | Print-on-demand / licensing | Rp 79.000 | ~45% | Phase 4+ |
 
 **Why these and in this order:** M1 needs no code and catches goodwill from the auto-post traffic immediately. M5 calendar rides the year-end window. M2/M6 only make sense once FM1/FM2 have usage. M3 is the hero product — personal, giftable, high ticket, and seasonal (Lebaran, Hari Ayah 12 Nov, Father's Day June) — but needs FM2 data first.
 
@@ -259,6 +285,7 @@ FM2 unlimited + FM4 all audio + extra card themes + 50 AI credits/month. Suggest
   - **Bait card** (default, daily): image `https://abimisme.situs.id/assets/kitab/{j}-{b}-{bait}.jpg`.
   - **Kutipan vs Kitab** (2×/week): kutipan asli as the hook, kitab as the punchline.
   - **Kisah teaser** (1×/week): first paragraph + link; carousel later.
+  - **Komik** (1×/week, once FM5 ships): episode page 1 as the carousel cover, remaining panels as the swipe, link to `/komik/:slug`.
   - Bab 1–3 may be posted like any other bab; their text is never edited.
 - **Caption templates per platform** (`worker/src/captions.ts`), respecting limits (X 280 with link = 23 chars, Threads 500, IG 2,200). Example IG:
   ```
@@ -317,9 +344,9 @@ Dates are targets; scope wins over dates.
 |---|---|---|---|
 | **0. Foundation** | 2–8 Nov 2026 | Can measure; has a backend | Cloudflare Web Analytics; `abimisme-api` worker + D1 skeleton; `/api/event`; M1 tip-jar link in footer + end of kisah |
 | **1. Find & Grow** | 9 Nov – 13 Dec | Search live; daily auto-posting live | **F1 Cari**, **O2 Admin + SSO**, **O1 Auto-post** (IG, Threads, FB first; X after cost check), F2 Story card + WA text |
-| **2. Come back** | 14 Dec – 31 Jan 2027 | Habit | F3 Nasihat Hari Ini + Telegram/WA channel, F4 bookmarks, F5 Tebak 2.0, M5 Kalender 2027 (Dec) |
-| **3. Freemium** | Jan – Mar 2027 | First recurring revenue | User login, FM1 Sabda Bapak + M2 credits, FM2 Kitab Bapakku, M3/M4 book **pre-order opens early Jan for Lebaran**, Premium fake-door → M6 |
-| **4. Expand** | Apr – Jun 2027 | Diversify | FM3 sync, FM4 audio, F6 character pages, M7 merch, comic pilot from `manga/` |
+| **2. Come back** | 14 Dec – 31 Jan 2027 | Habit | F3 Nasihat Hari Ini + Telegram/WA channel, F4 bookmarks, F5 Tebak 2.0, M5 Kalender 2027 (Dec), **user login (open Google sign-in, reuses the admin login)** and **FM5 comic** (`/komik`, Kisah 1 as pilot, episodes 1–4 open, rest need login) |
+| **3. Freemium** | Jan – Mar 2027 | First recurring revenue | FM1 Sabda Bapak + M2 credits, FM2 Kitab Bapakku, M3/M4 book **pre-order opens early Jan for Lebaran**, Premium fake-door → M6 |
+| **4. Expand** | Apr – Jun 2027 | Diversify | FM3 sync, FM4 audio, F6 character pages, M7 merch, M8 printed comic volume |
 
 **Quick win this week:** Hari Ayah Nasional is **12 Nov**. Before then: tip jar live, and a manually posted "Hari Ayah" card series (the admin won't be ready; post by hand).
 
@@ -353,6 +380,8 @@ app/lib/search-synonyms.ts   slang/synonym map
 app/lib/topics.ts            situation chips
 app/routes/cari.tsx          search page
 app/routes/admin.tsx         admin SPA (client only)
+app/routes/komik-list.tsx    episode list (free / locked state)
+app/routes/komik.tsx         comic reader (pages 2+ of locked episodes come from the worker)
 app/components/SearchField, SearchResult, TopicChips, AdminQueueRow, PlatformChip (+ stories)
 worker/                      Cloudflare Worker "abimisme-api"
   src/index.ts               router: /api/auth, /api/admin/*, /api/event
@@ -370,13 +399,14 @@ Platform adapter interface: `publish(post, caption, token) → { remoteId, remot
 - Rate-limit `/api/event` and the future AI endpoint per IP.
 
 ### 8.4 Events to track (`POST /api/event`, no personal data, no cookies)
-`search` (query, result count) · `share` (kind, format) · `bookmark` · `quiz_finished` (score) · `tip_click` · `post_click` (`src`). Store aggregated per day in D1.
+`search` (query, result count) · `share` (kind, format) · `bookmark` · `quiz_finished` (score) · `tip_click` · `post_click` (`src`) · `komik_read` (slug, last page) · `komik_login_prompt_view` / `komik_login_click` / `komik_login_done`. Store aggregated per day in D1.
 
 ---
 
 ## 9. Notes for the AI designer
 
 - **Keep the kitab feel.** Paper, ink, terracotta, lantern palette; serif for kitab text, clean sans for UI; generous line height. Dark mode for everything.
+- **Comic screens (FM5):** episode list with *open / login to read* badges, comic reader (4:5 page, swipe or scroll, panel-by-panel zoom on mobile), login-gate fade with the soft "Masuk dengan Google, gratis" line, page share card with the bait reference `(1:1:5)` in the footer. Lettering must stay readable at 360 px wide; keep speech in Bahasa Indonesia, kitab quote panels styled like the web (serif, terracotta underline).
 - **New screens to design:** Cari (empty, typing, results grouped by bait, no results), share sheet with 4 options, 9:16 Story card template, Simpanan, Tebak streak + title card, Admin (Queue, History, Connections, login), Sabda Bapak input/result card, Kitab Bapakku cover themes, tip jar block ("Traktir Pak Abi kopi").
 - **Search result card anatomy:** small italic kutipan asli (with quote marks) → kitab baris (serif, highlight matches in lantern yellow) → footer: `1:3:3 · Bab 3: Kesehatan dan Pola Hidup · Muncul di 2 kisah` → actions (Buka, Bagikan, Simpan).
 - **Tone:** Pak Abi speaks in microcopy — empty states, errors, loading ("Sebentar, Bapak cari kacamata dulu…").
@@ -396,3 +426,6 @@ Platform adapter interface: `publish(post, caption, token) → { remoteId, remot
 | AI produces offensive or off-style text | Few-shot prompt from real pairs, moderation, daily spend cap, report button |
 | Search misses slang | Synonym map + zero-result log reviewed monthly |
 | Physical book logistics | Pre-order only, POD partner, clear delivery dates before Lebaran |
+| Comic needs weekly art and falls behind | Build 6 episodes before launch; skip a week openly rather than ship rushed art; every episode has a plan file first |
+| Login gate annoys readers or leaks | Page 1 of every episode and episodes 1–4 stay open, nothing else on the site needs login, the gate is enforced by the worker, one-tap Google sign-in |
+| Storing user accounts adds privacy duty | Store only email and name, privacy note on sign-in, "Hapus akun saya", no trackers |

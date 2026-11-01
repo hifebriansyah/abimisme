@@ -16,7 +16,11 @@ const NAMES = [
   "compass",
   "close",
   "thumbsUp",
+  "image",
+  "chevronLeft",
+  "chevronRight",
   "flame",
+  "search",
 ] as const;
 
 const meta = { title: "Components/Icon", component: Icon } satisfies Meta<typeof Icon>;

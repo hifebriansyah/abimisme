@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import { Button } from "~/components/Button";
 import { Icon, type IconName } from "~/components/Icon";
 import { Wordmark, logoSrc } from "~/components/AppBar";
+import { SearchField } from "~/components/SearchField";
+import { TopicChips } from "~/components/TopicChips";
 import {
   asliOf,
   babTitle,
@@ -62,6 +64,8 @@ export function Daily({ bait, onAgain }: { bait: Bait; onAgain: () => void }) {
 }
 
 export default function Home() {
+  const navigate = useNavigate();
+  const [searchQuery, setSearchQuery] = useState("");
   // The page is pre-rendered, so it starts on a fixed bait and swaps to a random one once it is in the browser.
   const [today, setToday] = useState<Bait>(() => dailyBaits()[0]);
   useEffect(() => setToday(pick(dailyBaits())), []);
@@ -71,6 +75,10 @@ export default function Home() {
     do next = pick(pool);
     while (pool.length > 1 && next === today);
     setToday(next);
+  };
+  const goSearch = (q: string) => {
+    const trimmed = q.trim();
+    navigate(trimmed ? `/cari?q=${encodeURIComponent(trimmed)}` : "/cari");
   };
   return (
     <>
@@ -84,6 +92,14 @@ export default function Home() {
           Nasihat bapak-bapak Indonesia yang bijak, nyeleneh dan bikin “iya juga ya”. Dikompilasi jadi kitab puitis, lengkap
           dengan kisahnya.
         </p>
+      </section>
+      <section className="home-search" aria-label="Cari Masalah Hidupmu">
+        <SearchField
+          value={searchQuery}
+          onChange={setSearchQuery}
+          onSubmit={goSearch}
+        />
+        <TopicChips />
       </section>
       <Daily bait={today} onAgain={again} />
       <div className="doors">

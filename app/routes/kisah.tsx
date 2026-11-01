@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Link, useNavigate, useParams } from "react-router";
+import { Link, useLocation, useNavigate, useParams } from "react-router";
 import { Button } from "~/components/Button";
 import { Icon } from "~/components/Icon";
 import { StoryBody } from "~/components/StoryBody";
@@ -15,11 +15,21 @@ export const meta = ({ params }: { params: Record<string, string | undefined> })
 
 export default function Kisah() {
   const { slug = "" } = useParams();
+  const { hash } = useLocation();
   const navigate = useNavigate();
   const { share } = useShare();
   const i = stories.findIndex((s) => s.slug === slug);
   const prev = stories[i - 1];
   const next = stories[i + 1];
+
+  // Scroll to deep-linked paragraph (#p-N) when arriving from search
+  useEffect(() => {
+    if (!hash) return;
+    const el = document.getElementById(hash.slice(1));
+    if (el) {
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }, [slug, hash]);
 
   // Arrow keys move between stories
   useEffect(() => {

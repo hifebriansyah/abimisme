@@ -25,6 +25,10 @@ export function AppBar() {
         </Link>
         <ThemeToggle />
         <nav className="nav" aria-label="Utama">
+          <NavLink to="/cari" title="Cari nasihat (/)" aria-label="Cari nasihat">
+            <Icon name="search" />
+            <span className="wide">Cari</span>
+          </NavLink>
           <NavLink to="/kitab">Kitab</NavLink>
           <NavLink to="/kisah">Kisah</NavLink>
           <NavLink to="/kata-bapak">Kutipan</NavLink>

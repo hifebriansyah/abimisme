@@ -12,3 +12,10 @@ export const Default: Story = {};
 export const OneLineSelected: Story = { args: { selection: { from: 1, to: 1 } } };
 export const RangeSelected: Story = { args: { selection: { from: 1, to: 3 }, asliOpen: true } };
 export const UsedInStories: Story = { args: { bait: findBait(3, 4)! } };
+export const SearchHighlighted: Story = {
+  args: {
+    bait: findBait(3, 1)!,
+    asliOpen: true,
+    highlightTerms: ["makan", "makanlah"],
+  },
+};

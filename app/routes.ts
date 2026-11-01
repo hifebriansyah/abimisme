@@ -4,6 +4,7 @@ import { type RouteConfig, index, layout, route } from "@react-router/dev/routes
 export default [
   layout("routes/_app.tsx", [
     index("routes/home.tsx"),
+    route("cari", "routes/cari.tsx"),
     // jilid, or jilid/bab/bait, or jilid/bab/bait/baris (a line, or a range such as 1-3): one page, so selecting a line does not reload it
     route("kitab/*", "routes/kitab.tsx"),
     route("bait/:jilid/:bab/:bait", "routes/bait.tsx"),
