@@ -1,7 +1,7 @@
 # abimisme — Product Roadmap
 
 > **Owner:** Febri · **Written by:** Product · **Date:** 1 Nov 2026 · **Horizon:** Nov 2026 – Jun 2027
-> Supersedes the roadmap part of [`plan.md`](./plan.md). Content rules in [`claude.md`](./claude.md) still apply.
+> Supersedes the roadmap part of [`plan.md`](./plan.md). Content rules in [`CLAUDE.md`](./CLAUDE.md) still apply.
 
 ---
 
@@ -86,7 +86,7 @@ Analytics must be **cookieless** (Cloudflare Web Analytics for page views) plus 
 2. **Static first.** Reading, search, quiz, bookmarks stay 100% client-side and work offline. A backend is only for things that *must* be server-side (posting to social media, login, payments, AI).
 3. **No ads, no dark patterns.** No banners, no popups, no interstitials. Kitab, kutipan, kisah and search never need login. The one exception is the later part of the comic (FM5), which only asks for a free Google sign-in. Paid things are *extra*, never a wall in front of the kitab.
 4. **Free stays generous.** Everything that exists today stays free forever. Freemium caps only apply to things that cost us money per use (AI, print, storage).
-5. **Content rules are law.** Follow `claude.md`: reference format, parentheses for added context, 2–4 references per kisah, and **never change the first 3 bab**.
+5. **Content rules are law.** Follow `CLAUDE.md`: reference format, parentheses for added context, 2–4 references per kisah, and **never change the first 3 bab**.
 6. **Bahasa Indonesia UI**, warm and short, in Pak Abi's voice ("Belum ketemu, Nak. Coba kata lain.").
 7. **Every new public page goes in the sitemap** (`scripts/site-paths.ts`) in the same change. Private pages (`/admin`) never do.
 
@@ -197,7 +197,7 @@ Freemium needs light **user accounts** (Google sign-in, same mechanism as the ad
 **What:**
 - Input: the saying (≤ 200 chars) + optional context (who said it).
 - Output: 2–4 baris in kitab style, a fake address like `(5:∞:12)` marked *Kitab Warga*, and a 1:1 + 9:16 card.
-- Model: Claude (`claude-haiku-5-5` for cost), few-shot prompt built from 10 real kutipan → kitab pairs; refuse/soften hateful or private content; output must follow `claude.md` style.
+- Model: Claude (`claude-haiku-5-5` for cost), few-shot prompt built from 10 real kutipan → kitab pairs; refuse/soften hateful or private content; output must follow `CLAUDE.md` style.
 - **Free:** 3 per day per device (anonymous), 5 per day when logged in. **Paid:** credit packs (M2).
 - Cost guardrail: hard daily spend cap in the worker; track cost per generation (target < Rp 50).
 

@@ -2,7 +2,7 @@
 
 Kitab nasihat bapak-bapak. A pre-rendered single-page app: Vite, React 19, React Router 7 (framework mode, `ssr: false`) and Storybook.
 
-The content is three Markdown files in this folder (see `claude.md`): `kutipan.md` → `kitab.md` → `kisah.md`.
+The content is three Markdown files in this folder (see `CLAUDE.md`): `kutipan.md` → `kitab.md` → `kisah.md`.
 They are imported as text and parsed in `app/lib/parse.ts`, so editing one is enough; there is no database.
 
 ```bash
